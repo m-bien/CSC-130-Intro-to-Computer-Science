@@ -22,3 +22,5 @@ My solutions to Kikuchi's CSC 130 Java assignments
 
 **8.** Get whole and real number, convert to character 
 
+**9.** Arrays and methods <br/>
+&emsp;*note: Madelyn boycotted this lab :)* 
