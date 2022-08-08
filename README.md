@@ -16,11 +16,12 @@ My solutions to Kikuchi's CSC 130 Java assignments
 
 **5.** Formatting Lab 4
 
-**6.** Count number of user inputs, count number of even inputs, convert to binary 
+**6.** While Loop: count number of user inputs, count number of even inputs, convert to binary 
 
 **7.** Menu: find area of square, rectangle, and circle
 
-**8.** Get whole and real number, convert to character 
+**8.** Methods: get whole and real number, convert to character <br/>
+&emsp;* *group lab*
 
-**9.** Arrays and methods <br/>
-&emsp;*note: Madelyn boycotted this lab :)* 
+**9.** Arrays & Methods: user input, create array, traverse array, sort array, switch and copy elements <br/>
+&emsp;* *Madelyn boycotted this lab :)* 
