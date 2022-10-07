@@ -28,7 +28,7 @@ public class GoodMLab3 {
         System.out.println("Choice 3 will generate 4 random numbers to create a 4-digit PIN");
         System.out.println("Choice 4 will test if numbers are above 2, 4, & 6 respectively");
         
-        // ----- variables -----
+        // --- variables ---
         int choice = 0;
         int numberOne = 0;
         int numberTwo = 0;
@@ -41,74 +41,74 @@ public class GoodMLab3 {
         int sum = 0;
         boolean testing = true;
         
-        Scanner scanner = new Scanner(System.in);
+        // --- input 3 numbers ---
+        Scanner keyboard = new Scanner(System.in);
         
-        // ----- choice 1: add 3 numbers -----
         System.out.print("\nEnter a whole number in the range of 0 to 15: ");
-        numberOne = scanner.nextInt();
+        numberOne = keyboard.nextInt();
+
         System.out.print("Enter another whole number in the range of 0 to 15: ");
-        numberTwo = scanner.nextInt();
+        numberTwo = keyboard.nextInt();
+
         System.out.print("Enter a third whole number in the range of 0 to 15: ");
-        numberThree = scanner.nextInt();
-          
-        sum = numberOne + numberTwo + numberThree;
-        System.out.println();
+        numberThree = keyboard.nextInt();
         
-        // ----- menu -----
-        System.out.println("******************** Menu Choices: ********************");
-        System.out.println("1. Add the 3 numbers together");
+        // --- menu ---
+        System.out.println();
+        System.out.println("\n************************* Menu *************************");
+        System.out.println("1. Add the three numbers together");
         System.out.println("2. Compare and sort the numbers");
         System.out.println("3. Use generated random numbers to create a 4-digit PIN");
         System.out.println("4. Test if numbers are above 2, 4, & 6");
-        System.out.println("*******************************************************");
-        
-        System.out.println();
+        System.out.println("********************************************************\n");
+
         System.out.print("Enter your menu choice, 1, 2, 3, or 4: ");
-        choice = scanner.nextInt();    
-        
-                 
-        // ----- choice 2: compare and sort -----
-        if (numberTwo < numberOne){
-            temp = numberOne;
-            numberOne = numberTwo;
-            numberTwo = temp;
-        }
-        if (numberThree < numberTwo) {
-            temp = numberTwo;
-            numberTwo = numberThree;
-            numberThree = temp;
-        }
-        if (numberTwo < numberOne) {
-            temp = numberOne;
-            numberOne = numberTwo;
-            numberTwo = temp;
-        }       
-               
-        
-        // ----- choice 3: generate 4 digit PIN -----
-        randomNumber1 = (int)(Math.random() * 10);
-        randomNumber2 = (int)(Math.random() * 10);
-        randomNumber3 = (int)(Math.random() * 10);
-        randomNumber4 = (int)(Math.random() * 10);
-            
-        
-        // ----- choice 4: test if above 2,4,6 -----
-        if (numberOne > 2 && numberTwo > 4 && numberThree > 6) {
-            testing = true;
-        }
-        else {
-            testing = false;
-        }
-               
-        
-        // switch
-        switch (choice){
-            case 1: System.out.println("The sum of " + numberOne + " + " + numberTwo + " + " + numberThree + " = " + sum); break;
-            case 2: System.out.println("In sorted order the numbers are: " + numberOne + " " + numberTwo + " " + numberThree); break;
-            case 3: System.out.println("Generating a random 4-digit pin number. Numbers can be duplicated");
-                    System.out.println("  Your pin number is: " + randomNumber1 + randomNumber2 + randomNumber3 + randomNumber4); break;
-            case 4: System.out.println(testing ? "The numbers are above 2, 4, & 6." : "The numbers are not above 2, 4, & 6.");        
-                    
+        choice = keyboard.nextInt();
+
+        // --- switch --- 
+        switch (choice) {
+            case 1:
+                sum = numberOne + numberTwo + numberThree;
+                System.out.println("The sum is of " + numberOne + " + " + numberTwo + " + " + numberThree + " = " + sum); 
+                break;
+
+            case 2:
+                if (numberTwo < numberOne) {
+                    temp = numberOne;
+                    numberOne = numberTwo;
+                    numberTwo = temp;
+                }
+                if (numberThree < numberTwo) {
+                    temp = numberTwo;
+                    numberTwo = numberThree;
+                    numberThree = temp;
+                }
+                if (numberTwo < numberOne) {
+                    temp = numberOne;
+                    numberOne = numberTwo;
+                    numberTwo = temp;
+                }
+                System.out.println("In sorted order the numbers are: " + numberOne + " " + numberTwo + " " + numberThree);
+                break;
+
+            case 3:
+                System.out.println("\nGenerating a 4-digit pin number. Numbers can be duplicated");
+                randomNumber1 = (int)(Math.random() * 10);
+                randomNumber2 = (int)(Math.random() * 10);
+                randomNumber3 = (int)(Math.random() * 10);
+                randomNumber4 = (int)(Math.random() * 10);
+                System.out.println("   Your pin number is: " + randomNumber1 + randomNumber2 + randomNumber3 + randomNumber4 + "\n");
+                break;
+
+            case 4:
+                testing = numberOne > 2 && numberTwo > 4 && numberThree > 6;
+
+                if (testing) {
+                    System.out.println("\nThe numbers are above 2, 4, & 6.");
+                } else {
+                    System.out.println("\nThe numbers are not above 2, 4, & 6.");
+                }
+                break;
         }
     }
 }
