@@ -1,8 +1,6 @@
 ![thumbnail](https://i.ibb.co/cvb1KYv/CSC-130-Thumbnail.png)
 <hr>
 
-My solutions to Kikuchi's CSC 130 Java assignments
-
 ### Labs
 
 **1.** Find sum, product, and difference of two numbers 
