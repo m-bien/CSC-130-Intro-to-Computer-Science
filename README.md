@@ -22,4 +22,4 @@
 &emsp;* *group lab*
 
 **9.** Arrays & Methods: user input, create array, traverse array, sort array, switch and copy elements <br/>
-&emsp;* *Madelyn boycotted this lab :)* 
+&emsp;* *I boycotted this lab :)* 
